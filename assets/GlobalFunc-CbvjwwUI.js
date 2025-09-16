@@ -1,0 +1,1 @@
+function o(t){return typeof t=="number"&&!isNaN(t)?new Intl.NumberFormat().format(t).replace(/,/g,"."):"-"}const f=t=>{if(!t||t==="")return"";const e=new Date(t),a=String(e.getDate()).padStart(2,"0"),r=String(e.getMonth()+1).padStart(2,"0"),n=e.getFullYear();return`${a}/${r}/${n}`};export{f as a,o as f};
